@@ -316,7 +316,14 @@
     letter-spacing: 0.28em;
     text-transform: uppercase;
     color: rgba(243,239,231,0.55);
+    padding: 0 16px;
   }
+  .footer-line a, .roster .name a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(243,239,231,0.35);
+  }
+  .footer-line a:hover, .roster .name a:hover { border-bottom-color: rgba(243,239,231,0.9); }
 
   /* ========== TWEAKS HOST ========== */
   #tweaks-root { position: fixed; right: 18px; bottom: 18px; z-index: 50; }
@@ -394,7 +401,7 @@
   <!-- rendered by JS -->
 </section>
 
-<div class="footer-line">Created by Taylor Drew &nbsp;·&nbsp; Directed by Oscar Monroy &nbsp;·&nbsp; 2026</div>
+<div class="footer-line">Written and created by <a href="https://taylordrew4u.com" target="_blank" rel="noopener">Taylor Drew</a> &nbsp;·&nbsp; Winner, Best Writer &mdash; AltFF 2026 &nbsp;·&nbsp; Directed by Oscar Monroy &nbsp;·&nbsp; 2026</div>
 
 <div id="tweaks-root"></div>
 
@@ -449,7 +456,7 @@ const PAGES = {
     subtitle: "Crew",
     content: `
       <div class="roster">
-        <div class="row"><span class="role">Created by</span><span class="name">Taylor Drew</span></div>
+        <div class="row"><span class="role">Written &amp; Created by</span><span class="name"><a href="https://taylordrew4u.com" target="_blank" rel="noopener">Taylor Drew</a></span></div>
         <div class="row"><span class="role">Directed by</span><span class="name">Oscar Monroy</span></div>
         <div class="row"><span class="role">Director of Photography</span><span class="name">Mike Cerisano</span></div>
         <div class="row"><span class="role">Costume Design</span><span class="name">Taylor Drew</span></div>

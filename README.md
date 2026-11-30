@@ -123,7 +123,7 @@ The site is deployed on Vercel as a static site. `index.html` sits at the reposi
 
 ## Credits
 
-**Created by** Taylor Drew · **Directed by** Oscar Monroy · **Director of Photography** Mike Cerisano · **Costume Design** Taylor Drew · **Asst. Camera & Grip** Miguel Dusauzay · **Music** Jared Bailey
+**Written and created by** [Taylor Drew](https://taylordrew4u.com) (Winner, Best Writer — AltFF 2026) · **Directed by** Oscar Monroy · **Director of Photography** Mike Cerisano · **Costume Design** Taylor Drew · **Asst. Camera & Grip** Miguel Dusauzay · **Music** Jared Bailey
 
 **Cast:** Taylor Drew (starring), Adiel Kay (starring), Evan Kash (featuring)
 
