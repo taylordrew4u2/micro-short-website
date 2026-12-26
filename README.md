@@ -29,7 +29,7 @@
 - **A grid that never overflows the screen.** The Awards grid uses `grid-auto-rows: minmax(0, 1fr)` with `max-height: 100%` and `object-fit: contain` on the images, so 14 laurels share a fixed canvas height instead of pushing past the viewport.
 - **Cheap cross-fades.** All five stills sit in the DOM as stacked, absolutely positioned layers. Changing views only toggles an `is-active` class, and a 700 ms `opacity` transition (with `will-change: opacity`) does the rest. A gradient plus radial vignette keeps text readable on any frame.
 - **Fluid type with `clamp()`.** The title, nav, laurels and spacing scale between phone and desktop with no breakpoint jumps. Fonts are Anton and Oswald from Google Fonts, with `preconnect` and `display=swap`.
-- **Zero dependencies.** No framework, no build step and no third-party JavaScript. `index.html` is about 14 KB including all CSS and JS. The stills are full-resolution PNGs (the home frame alone is 5.5 MB), which is the clear next target for optimization.
+- **No build step.** The production homepage loads Cloudflare Web Analytics for aggregate page views. It skips browsers that signal Do Not Track or Global Privacy Control.
 
 ## Features
 

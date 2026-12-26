@@ -421,5 +421,17 @@
   if (!location.hash) location.replace("#home");
   setPage(pageFromHash());
 </script>
+<script>
+  // Count only public page loads, not changes between sections of the film page.
+  if (location.origin === "https://ohshitdidwejustkillaguy.com" &&
+      ["/", "/index.html"].includes(location.pathname) &&
+      navigator.doNotTrack !== "1" && !navigator.globalPrivacyControl) {
+    const beacon = document.createElement("script");
+    beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    beacon.referrerPolicy = "no-referrer";
+    beacon.dataset.cfBeacon = JSON.stringify({token: "8caa7b1e0af54074b6f58088c001e16a", spa: false});
+    document.head.appendChild(beacon);
+  }
+</script>
 </body>
 </html>
